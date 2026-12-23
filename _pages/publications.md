@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-**Xie, Y.** (2027). "Concentration and specialisation in patent intermediation: patent attorneys in interwar Japan, 1922–1940." _Scandinavian Economic History Review_, forthcoming.
+**Xie, Y.** (2027). "Concentration and specialisation in patent intermediation: patent attorneys in interwar Japan, 1922–1940." _Scandinavian Economic History Review_, 1–21. [https://doi.org/10.1080/03585522.2026.2771943](https://doi.org/10.1080/03585522.2026.2771943)
 
 **Xie, Y.**, La Mela, M. & Andersson, D. E. (2027). “You have no class! Large Language Model Classification of Nineteenth Century Patents in Sweden, 1852 to 1914.” _Jahrbuch für Wirtschaftsgeschichte/Economic History Yearbook_, forthcoming.
 
